@@ -1,0 +1,31 @@
+{
+ "theory": "../ch9",
+ "aim": "Capire che cosa deve uscire da una subquery prima di scriverla: un valore, una lista, una tabella, un sì o un no. Accorgersi di quelle che partono e rispondono male: il null dentro not in, la coppia spezzata, il massimo a pari merito, l'update che cancella.",
+ "knows": ["select", "from", "where", "distinct", "and", "or", "not", "in", "is", "null", "order", "by", "group", "having", "inner", "join", "on", "desc", "max", "min", "avg", "sum", "count", "between", "union", "all", "values", "into", "insert", "update", "delete", "set", "limit", "exists", "any"],
+ "routing": {
+  "evidence": "una quarantina di query eseguite dal libro e quattro esercizi dell'autore, tutti da scrivere: insegna a scrivere query dentro altre query",
+  "approved": "29 dicembre 2026",
+  "lessons": {
+   "dentro": ["skill", "eseguire la subquery da sola"],
+   "tipi": ["skill", "una risposta per tutti, o una per riga"],
+   "scalare": ["skill", "quando = si rompe"],
+   "lista": ["skill", "in con una subquery"],
+   "null": ["skill", "not in con un null"],
+   "all": ["skill", "più di tutti"],
+   "any": ["skill", "più di almeno uno"],
+   "coppie": ["skill", "l'ultimo di ogni gruppo"],
+   "correlata": ["skill", "sopra la media del proprio gruppo"],
+   "campanello": ["skill", "chi non c'è"],
+   "modificare": ["skill", "righe toccate e righe perse"],
+   "cavalletti": ["skill", "due totali da due tabelle"],
+   "salvadanai": ["skill", "fasce scritte nella query"],
+   "compiti": ["skill", "prima i totali"],
+   "bambole": ["skill", "il massimo, con i pari merito"],
+   "colonna": ["skill", "nomi senza join"],
+   "ordine": ["skill", "ordinare per un nome che non c'è"],
+   "modulo": ["skill", "insert con le chiavi cercate"],
+   "quadro": ["skill", "scegliere la forma"]
+  }
+ },
+ "not_trained": {}
+}
