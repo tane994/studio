@@ -1,0 +1,26 @@
+{
+ "theory": "../ch11",
+ "aim": "Scrivere un case che regge anche le righe che non avevi previsto: l'ordine delle condizioni, l'else, i null, e la differenza fra zero e niente dentro una somma, un conteggio, una divisione, un update.",
+ "knows": ["select", "from", "where", "distinct", "and", "or", "not", "in", "is", "null", "order", "by", "group", "having", "inner", "join", "on", "desc", "asc", "max", "min", "avg", "sum", "count", "between", "union", "all", "left", "cross", "exists", "date", "case", "when", "then", "else", "end", "update", "set", "like", "coalesce", "nullif", "subquery"],
+ "routing": {
+  "evidence": "una dozzina di query eseguite dal libro, un update e due esercizi dell'autore, tutti da scrivere: insegna a scrivere espressioni case",
+  "approved": "29 dicembre 2026",
+  "lessons": {
+   "bivio": ["skill", "scegliere un valore per riga"],
+   "ordine": ["skill", "l'ordine delle condizioni"],
+   "nessuno": ["skill", "else e null"],
+   "cassetti": ["skill", "subquery dopo then"],
+   "breve": ["skill", "la forma breve e i suoi limiti"],
+   "colonne": ["skill", "righe che diventano colonne"],
+   "contare": ["skill", "sum, count, avg con case"],
+   "segno": ["skill", "somme con condizioni"],
+   "esiste": ["skill", "sì o no accanto a ogni riga"],
+   "fino": ["skill", "raccogliere in categorie"],
+   "zero": ["skill", "proteggere una divisione"],
+   "aggiorna": ["skill", "update con case"],
+   "null": ["skill", "sostituire i null"],
+   "posto": ["skill", "case in order by e group by"]
+  }
+ },
+ "not_trained": {}
+}
