@@ -1,0 +1,25 @@
+{
+ "theory": "../ch10",
+ "aim": "Decidere quale elenco deve essere completo prima di scrivere il join, e accorgersi dei left join che non servono più: il filtro in where, l'inner join in fondo, count con l'asterisco.",
+ "knows": ["select", "from", "where", "distinct", "and", "or", "not", "in", "is", "null", "order", "by", "group", "having", "inner", "join", "on", "desc", "max", "min", "avg", "sum", "count", "between", "union", "all", "left", "right", "full", "outer", "cross", "natural", "using", "exists", "date"],
+ "routing": {
+  "evidence": "venti query eseguite dal libro e quattro esercizi dell'autore, tutti da scrivere: insegna a scrivere join che non perdono righe",
+  "approved": "29 dicembre 2026",
+  "lessons": {
+   "mancano": ["skill", "accorgersi delle righe perse"],
+   "resta": ["skill", "tenere chi non trova"],
+   "verso": ["skill", "left e right"],
+   "filtro": ["skill", "on, where e is null"],
+   "tre": ["skill", "più outer join in fila"],
+   "capo": ["skill", "outer join con se stessa"],
+   "contrario": ["skill", "capi con zero persone"],
+   "incrocio": ["skill", "tutte le combinazioni"],
+   "cifre": ["skill", "fabbricare numeri"],
+   "anno": ["skill", "fabbricare giorni"],
+   "zeri": ["skill", "contare gli zeri"],
+   "naturale": ["skill", "i nomi uguali"],
+   "quadro": ["skill", "scegliere il join"]
+  }
+ },
+ "not_trained": {}
+}
