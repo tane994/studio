@@ -1,0 +1,108 @@
+{
+ "theory": "../ch3",
+ "aim": "Scrivere da soli una query su una tabella: scegliere le righe con and e or, calcolare e dare un nome alle colonne, metterle in fila. Leggere una query con un join o una vista senza doverla scrivere.",
+ "knows": [
+  "select",
+  "where",
+  "and",
+  "or",
+  "is",
+  "null",
+  "create",
+  "table",
+  "insert",
+  "JavaScript",
+  "inner"
+ ],
+ "routing": {
+  "evidence": "26 comandi eseguiti dal libro, 4 esercizi dell'autore, 7 rimandi ad altri capitoli: insegna a scrivere le prime query; gruppi, subquery e viste li mostra soltanto e li rimanda ai capitoli 8, 9 e 14; un join lo fa completare",
+  "approved": "29 dicembre 2026",
+  "lessons": {
+   "inizio": [
+    "model",
+    "chiavi e rimandi delle tabelle della banca"
+   ],
+   "connessione": [
+    "mechanism",
+    "chi la dà, chi la tiene, quando finisce"
+   ],
+   "controlli": [
+    "mechanism",
+    "permessi, sintassi, e chi sceglie la strada"
+   ],
+   "risposta": [
+    "idea",
+    "zero righe sono una risposta"
+   ],
+   "clausole": [
+    "mechanism",
+    "l'ordine in cui lavorano"
+   ],
+   "select": [
+    "skill",
+    "scegliere le colonne"
+   ],
+   "pezzi": [
+    "skill",
+    "letterali, espressioni, funzioni"
+   ],
+   "etichette": [
+    "skill",
+    "dare un nome alle colonne"
+   ],
+   "doppioni": [
+    "skill",
+    "distinct, e quando non usarlo"
+   ],
+   "tipi": [
+    "idea",
+    "che cosa conta come tabella"
+   ],
+   "subquery": [
+    "shown",
+    "un esempio, il resto nel capitolo 9"
+   ],
+   "vista": [
+    "shown",
+    "un esempio, il resto nel capitolo 14"
+   ],
+   "legame": [
+    "skill",
+    "completare un join già scritto, come nell'esercizio 3-4 dell'autore. Scriverlo da zero viene nel capitolo 5"
+   ],
+   "nomignoli": [
+    "skill",
+    "alias di tabella, esercizio 3-4 dell'autore"
+   ],
+   "where": [
+    "skill",
+    "una o più condizioni"
+   ],
+   "parentesi": [
+    "skill",
+    "and e or insieme"
+   ],
+   "gruppi": [
+    "shown",
+    "l'autore chiede di aspettare il capitolo 8"
+   ],
+   "ordine": [
+    "skill",
+    "una colonna, poi un'altra"
+   ],
+   "verso": [
+    "skill",
+    "asc e desc"
+   ],
+   "calcolo": [
+    "skill",
+    "ordinare per un'espressione"
+   ],
+   "posizione": [
+    "skill",
+    "numeri al posto dei nomi"
+   ]
+  }
+ },
+ "not_trained": {}
+}
