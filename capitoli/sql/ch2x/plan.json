@@ -1,0 +1,111 @@
+{
+  "theory": "../ch2",
+  "aim": "Creare tabelle che rifiutano i dati sbagliati, riempirle nell'ordine giusto, correggere e cancellare senza farsi male, leggere un errore e sapere che cosa fare.",
+  "knows": [
+    "select",
+    "where",
+    "and",
+    "or",
+    "order",
+    "drop",
+    "is",
+    "JavaScript"
+  ],
+  "routing": {
+    "evidence": "27 comandi eseguiti dal libro, 0 esercizi dell'autore, 11 rimandi ad altri capitoli: insegna a scrivere, ma un quarto delle lezioni è su come si progetta",
+    "approved": "29 dicembre 2026",
+    "lessons": {
+      "inizio": [
+        "model",
+        "scegliere il tipo di una colonna"
+      ],
+      "stesura": [
+        "model",
+        "dall'idea al progetto sulla carta"
+      ],
+      "rifinire": [
+        "model",
+        "colonne composte, elenchi, chiave"
+      ],
+      "quanto": [
+        "model",
+        "quando fermarsi"
+      ],
+      "crea": [
+        "skill",
+        "create table"
+      ],
+      "vincolo": [
+        "skill",
+        "check, e che cosa lascia passare"
+      ],
+      "descrivi": [
+        "shown",
+        "leggere la descrizione di una tabella"
+      ],
+      "null": [
+        "idea",
+        "che cosa vuol dire un valore che manca"
+      ],
+      "figlia": [
+        "skill",
+        "chiave di due colonne e chiave esterna"
+      ],
+      "insert": [
+        "skill",
+        "le tre parti di un insert"
+      ],
+      "numeri": [
+        "mechanism",
+        "chi dà il numero quando si scrive in due"
+      ],
+      "william": [
+        "skill",
+        "nomi e valori per posizione, select con where"
+      ],
+      "ordine": [
+        "skill",
+        "più righe collegate, order by"
+      ],
+      "xml": [
+        "shown",
+        "un'altra forma per la stessa risposta"
+      ],
+      "update": [
+        "skill",
+        "cambiare le righe giuste"
+      ],
+      "delete": [
+        "skill",
+        "togliere righe, e quelle che non si possono togliere"
+      ],
+      "doppia": [
+        "mechanism",
+        "che cosa ferma una chiave primaria, e che cosa no"
+      ],
+      "orfana": [
+        "mechanism",
+        "l'ordine fra madre e figlia"
+      ],
+      "valori": [
+        "skill",
+        "leggere un errore a pezzi"
+      ],
+      "date": [
+        "skill",
+        "leggere una data dichiarando il formato"
+      ],
+      "banca": [
+        "model",
+        "lo schema che si usa fino alla fine del libro"
+      ],
+      "mappa": [
+        "model",
+        "leggere un diagramma ER"
+      ]
+    }
+  },
+  "not_trained": {
+    "xml": "cambia solo la busta della risposta, e nel lavoro lo fa quasi sempre il driver"
+  }
+}
