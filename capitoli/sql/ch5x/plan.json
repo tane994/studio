@@ -1,0 +1,80 @@
+{
+ "theory": "../ch5",
+ "aim": "Trovare il legame giusto fra le tabelle di una richiesta e scriverlo, sapendo prima quante righe devono uscire. Accorgersi che un join perde, moltiplica o scambia righe, anche se non c'è nessun errore.",
+ "knows": [
+  "select",
+  "where",
+  "and",
+  "or",
+  "is",
+  "null",
+  "order",
+  "by",
+  "inner",
+  "join",
+  "on"
+ ],
+ "routing": {
+  "evidence": "una ventina di comandi eseguiti dal libro e tre esercizi dell'autore, uno da completare e due da scrivere: insegna a scrivere join; l'ordine delle tabelle lo spiega soltanto",
+  "approved": "29 dicembre 2026",
+  "lessons": {
+   "ponte": [
+    "skill",
+    "trovare la colonna che lega"
+   ],
+   "cartesiano": [
+    "skill",
+    "riconoscerlo dal numero di righe"
+   ],
+   "on": [
+    "skill",
+    "la condizione, e quante coppie dà"
+   ],
+   "esclusi": [
+    "skill",
+    "chi sparisce"
+   ],
+   "scrivere": [
+    "skill",
+    "inner join, on, using"
+   ],
+   "virgola": [
+    "skill",
+    "tradurre la sintassi vecchia"
+   ],
+   "valanga": [
+    "skill",
+    "tre tabelle"
+   ],
+   "ordine": [
+    "idea",
+    "l'ordine lo decide il server"
+   ],
+   "subquery": [
+    "skill",
+    "che cosa deve dare la cartellina"
+   ],
+   "duevolte": [
+    "skill",
+    "due alias, due ricerche"
+   ],
+   "capi": [
+    "skill",
+    "il self-join"
+   ],
+   "intervallo": [
+    "skill",
+    "unire senza un uguale"
+   ],
+   "scacchi": [
+    "skill",
+    "ogni coppia una volta"
+   ],
+   "dove": [
+    "skill",
+    "legame o filtro"
+   ]
+  }
+ },
+ "not_trained": {}
+}
