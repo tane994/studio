@@ -1,0 +1,24 @@
+{
+ "theory": "../ch6",
+ "aim": "Scegliere l'operatore giusto per una richiesta detta a voce, e scrivere la query composta sapendo prima quante righe escono. Accorgersi che una query composta perde righe uguali, mescola colonne o si calcola in un altro ordine, anche se non c'è nessun errore.",
+ "knows": ["select", "from", "where", "distinct", "and", "or", "not", "in", "is", "null", "order", "by", "inner", "join", "on"],
+ "routing": {
+  "evidence": "una quindicina di query composte eseguite dal libro e tre esercizi dell'autore, uno sugli insiemi a mano e due da scrivere: insegna a scrivere query composte",
+  "approved": "29 dicembre 2026",
+  "lessons": {
+   "cerchi": ["skill", "tre operazioni, a mano"],
+   "mistero": ["skill", "combinare due differenze"],
+   "colonne": ["skill", "numero, tipo e posizione"],
+   "composta": ["skill", "quando due righe sono uguali"],
+   "unionall": ["skill", "sommare elenchi"],
+   "union": ["skill", "togliere i doppioni, quando si può"],
+   "intersect": ["skill", "in tutti e due"],
+   "except": ["skill", "nel primo e non nel secondo"],
+   "exceptall": ["skill", "una copia per volta"],
+   "ordinare": ["skill", "un order by solo"],
+   "precedenza": ["skill", "dall'alto in basso"],
+   "parentesi": ["skill", "intersect prima, e le parentesi"]
+  }
+ },
+ "not_trained": {}
+}
