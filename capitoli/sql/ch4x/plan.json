@@ -1,0 +1,115 @@
+{
+ "theory": "../ch4",
+ "aim": "Tradurre una richiesta detta a voce in una condizione che prende tutte le righe giuste e solo quelle, bordi e null compresi. Accorgersi che una condizione perde o aggiunge righe, anche se non c'è nessun errore.",
+ "knows": [
+  "select",
+  "where",
+  "and",
+  "or",
+  "is",
+  "null",
+  "order",
+  "inner",
+  "join",
+  "on"
+ ],
+ "routing": {
+  "evidence": "22 comandi eseguiti dal libro e 4 esercizi dell'autore, due da leggere e due da scrivere: insegna a scrivere condizioni; le espressioni regolari le mostra soltanto e rimanda a un altro libro",
+  "approved": "29 dicembre 2026",
+  "lessons": {
+   "alcune": [
+    "idea",
+    "quando where non serve"
+   ],
+   "and": [
+    "skill",
+    "tutte vere"
+   ],
+   "or": [
+    "skill",
+    "ne basta una"
+   ],
+   "parentesi": [
+    "skill",
+    "and e or insieme"
+   ],
+   "not": [
+    "skill",
+    "leggerlo e toglierlo"
+   ],
+   "pezzi": [
+    "idea",
+    "di che cosa è fatta una condizione"
+   ],
+   "uguale": [
+    "skill",
+    "legare e filtrare"
+   ],
+   "diverso": [
+    "skill",
+    "<> e !="
+   ],
+   "cancellare": [
+    "skill",
+    "la stessa where in delete e update"
+   ],
+   "intervallo": [
+    "skill",
+    "un anno, un mese, una fascia"
+   ],
+   "between": [
+    "skill",
+    "ordine dei limiti, bordi compresi"
+   ],
+   "numeri": [
+    "skill",
+    "i bordi di una fascia"
+   ],
+   "stringhe": [
+    "skill",
+    "prevedere un intervallo di testi"
+   ],
+   "in": [
+    "skill",
+    "una lista di valori"
+   ],
+   "insubquery": [
+    "skill",
+    "la lista scritta da un'altra tabella; il resto delle subquery nel capitolo 9"
+   ],
+   "notin": [
+    "skill",
+    "gli esclusi"
+   ],
+   "lettere": [
+    "idea",
+    "left prende l'inizio, e non basta: da qui si passa a like"
+   ],
+   "jolly": [
+    "skill",
+    "_ e %"
+   ],
+   "forma": [
+    "skill",
+    "un formato"
+   ],
+   "regex": [
+    "shown",
+    "l'autore ne mostra una e rimanda a un altro libro"
+   ],
+   "null": [
+    "idea",
+    "l'assenza di un valore"
+   ],
+   "isnull": [
+    "skill",
+    "is null e is not null"
+   ],
+   "sfugge": [
+    "skill",
+    "null dentro <> e not in"
+   ]
+  }
+ },
+ "not_trained": {}
+}
