@@ -1,5 +1,5 @@
 {
- "next": {"topic": "database", "text": "Da studiare adesso: Learning SQL 2, creare e riempire un database. Poi i suoi esercizi: quasi tutto SQL da scrivere."},
+ "next": {"topic": "database", "text": "Da studiare adesso: Learning SQL 2, creare e riempire un database, con i suoi esercizi. Poi il 3, le prime query: è già pronto."},
  "layers": [
   {"name": "Quello che ti distingue", "topics": ["llm", "prodotto"]},
   {"name": "Produzione", "topics": ["docker", "aws"]},
@@ -21,7 +21,7 @@
     {"title": "Learning SQL, Beaulieu", "chapters": [
       {"id": "sql-1", "n": "1", "title": "Da dove vengono le tabelle", "covers": "Modello relazionale, chiavi", "theory": "https://claude.ai/artifact/SEXZj2QybKaG5gRrSdR8js", "workbook": "https://claude.ai/artifact/SjsipKWqCA5M1XJUSfFVLJ"},
       {"id": "sql-2", "n": "2", "title": "Creare e riempire un database", "covers": "CREATE, INSERT, UPDATE, DELETE", "theory": "https://claude.ai/artifact/FYMUvQXcDemJB9QVWSCng4", "workbook": "https://claude.ai/artifact/7nTjdiYeDZfNrK6w1KsTz7"},
-      {"id": "sql-3", "n": "3", "title": "Le prime query", "covers": "SELECT, FROM, ORDER BY"},
+      {"id": "sql-3", "n": "3", "title": "Le prime query", "covers": "SELECT, FROM, ORDER BY", "theory": "https://claude.ai/artifact/QXy5jss4vQg7jxAduMvHmb", "workbook": "https://claude.ai/artifact/TbTMY3ovqAMFpd1xvHUgRf"},
       {"id": "sql-4", "n": "4", "title": "Filtrare", "covers": "WHERE, LIKE, NULL"},
       {"id": "sql-5", "n": "5", "title": "Interrogare più tabelle", "covers": "INNER JOIN, self-join"},
       {"id": "sql-6", "n": "6", "title": "Lavorare con gli insiemi", "covers": "UNION, INTERSECT, EXCEPT"},

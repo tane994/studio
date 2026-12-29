@@ -2,6 +2,7 @@
 libri/
 skill/
 outline.json
+capitoli/**/sql.js
 *.pdf
 
 node_modules/
