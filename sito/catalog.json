@@ -1,5 +1,5 @@
 {
- "next": {"topic": "database", "text": "Prossimo capitolo da preparare: Learning SQL 2, creare e riempire un database."},
+ "next": {"topic": "database", "text": "Da studiare adesso: Learning SQL 2, creare e riempire un database. Poi gli esercizi, da preparare insieme."},
  "layers": [
   {"name": "Quello che ti distingue", "topics": ["llm", "prodotto"]},
   {"name": "Produzione", "topics": ["docker", "aws"]},
@@ -20,7 +20,7 @@
   "database": {"n": 2, "name": "Database", "level": "A fondo", "first": true, "about": "Scrivere le query da zero e saper spiegare schema, indici, query plan, transazioni, paginazione e N+1. Non amministrare un server.", "books": [
     {"title": "Learning SQL, Beaulieu", "chapters": [
       {"id": "sql-1", "n": "1", "title": "Da dove vengono le tabelle", "covers": "Modello relazionale, chiavi", "theory": "https://claude.ai/artifact/SEXZj2QybKaG5gRrSdR8js", "workbook": "https://claude.ai/artifact/SjsipKWqCA5M1XJUSfFVLJ"},
-      {"id": "sql-2", "n": "2", "title": "Creare e riempire un database", "covers": "CREATE, INSERT, UPDATE, DELETE"},
+      {"id": "sql-2", "n": "2", "title": "Creare e riempire un database", "covers": "CREATE, INSERT, UPDATE, DELETE", "theory": "https://claude.ai/artifact/FYMUvQXcDemJB9QVWSCng4"},
       {"id": "sql-3", "n": "3", "title": "Le prime query", "covers": "SELECT, FROM, ORDER BY"},
       {"id": "sql-4", "n": "4", "title": "Filtrare", "covers": "WHERE, LIKE, NULL"},
       {"id": "sql-5", "n": "5", "title": "Interrogare più tabelle", "covers": "INNER JOIN, self-join"},
