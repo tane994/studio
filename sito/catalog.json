@@ -1,5 +1,5 @@
 {
- "next": {"topic": "database", "text": "Da studiare adesso: Learning SQL 2, creare e riempire un database, con i suoi esercizi. Poi il 3, le prime query, il 4, i filtri, il 5, i join, il 6, gli insiemi, l'8, i gruppi, il 9, le subquery, il 10, gli altri join, e l'11, la logica condizionale: sono già pronti."},
+ "next": {"topic": "database", "text": "Da studiare adesso: Learning SQL 2, creare e riempire un database, con i suoi esercizi. Poi il 3, le prime query, il 4, i filtri, il 5, i join, il 6, gli insiemi, l'8, i gruppi, il 9, le subquery, il 10, gli altri join, l'11, la logica condizionale, e l'appendice B, limit e upsert: sono già pronti."},
  "layers": [
   {"name": "Quello che ti distingue", "topics": ["llm", "prodotto"]},
   {"name": "Produzione", "topics": ["docker", "aws"]},
@@ -29,7 +29,7 @@
       {"id": "sql-9", "n": "9", "title": "Subquery", "covers": "Query dentro altre query, EXISTS", "theory": "https://claude.ai/artifact/Dbi4yrUjDRdVX2vGue5JQD", "workbook": "https://claude.ai/artifact/R736iPrrgVhhHcPpzwgDxb"},
       {"id": "sql-10", "n": "10", "title": "Join, seconda parte", "covers": "LEFT, RIGHT, CROSS", "theory": "https://claude.ai/artifact/QgFdsMvc5RiJpWeQNskbAc", "workbook": "https://claude.ai/artifact/2GWEonUZGWt2KDoiP3Jyih"},
       {"id": "sql-11", "n": "11", "title": "Logica condizionale", "covers": "CASE", "theory": "https://claude.ai/artifact/MsnwujGMY4fdaLVor1AoAj", "workbook": "https://claude.ai/artifact/9uA973mhCTvnasUjDqiaXc"},
-      {"id": "sql-b", "n": "B", "title": "LIMIT e upsert", "covers": "Dall'appendice"}
+      {"id": "sql-b", "n": "B", "title": "LIMIT e upsert", "covers": "Dall'appendice", "theory": "https://claude.ai/artifact/7EXESuG2hsnaPq2T7zDNGa", "workbook": "https://claude.ai/artifact/Jxt6Hugen8qDZ29cqrqK38"}
     ]},
     {"title": "Just Use Postgres!, Magda", "note": "Capitoli 2, 3 e 4. Il 3 (window function e CTE) viene subito dopo Learning SQL.", "todo": "Serve il PDF"},
     {"title": "SQL Performance Explained, Winand", "note": "Quasi tutto: B+ tree, indici su più colonne, N+1, paginazione.", "todo": "Serve il PDF"},

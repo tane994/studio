@@ -1,0 +1,24 @@
+{
+ "theory": "../chb",
+ "aim": "Chiedere solo le righe che servono, sempre le stesse, e scrivere una riga senza sapere se c'è già: limit con un ordine che decide davvero, e l'upsert al posto di controlla-e-poi-scrivi.",
+ "knows": ["select", "from", "where", "distinct", "and", "or", "not", "in", "is", "null", "nulls", "last", "order", "by", "group", "having", "inner", "join", "on", "desc", "asc", "max", "min", "avg", "sum", "count", "between", "left", "exists", "date", "case", "when", "then", "else", "end", "insert", "into", "values", "update", "delete", "set", "limit", "offset", "fetch", "first", "rows", "with", "ties", "conflict", "do", "nothing", "excluded", "greatest", "coalesce", "subquery"],
+ "routing": {
+  "evidence": "sei query con limit, un upsert e una delete eseguiti dal libro, tutti da scrivere: insegna a scrivere istruzioni",
+  "approved": "29 dicembre 2026",
+  "lessons": {
+   "massimo": ["skill", "mettere un massimo alle righe"],
+   "quali": ["skill", "order by prima di limit"],
+   "ultima": ["skill", "limit dopo i gruppi"],
+   "saltare": ["skill", "saltare righe"],
+   "pagine": ["skill", "chiedere una pagina"],
+   "classifica": ["skill", "scrivere una classifica"],
+   "parimerito": ["skill", "decidere fra pari"],
+   "seconda": ["skill", "riconoscere la chiave in conflitto"],
+   "upsert": ["skill", "inserire o aggiornare"],
+   "corsa": ["idea", "difendere il vincolo"],
+   "replace": ["mechanism", "che cosa si perde con replace"],
+   "vecchi": ["skill", "cancellare in ordine"]
+  }
+ },
+ "not_trained": {}
+}
