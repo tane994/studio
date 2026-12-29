@@ -1,0 +1,25 @@
+{
+ "theory": "../ch8",
+ "aim": "Dire prima quante righe esce da un group by, mettere ogni condizione nella clausola giusta, e scrivere la query che riassume. Accorgersi che un totale è sbagliato anche se non c'è nessun errore: conta cose invece di persone, salta i null, o somma due volte la stessa riga.",
+ "knows": ["select", "from", "where", "distinct", "and", "or", "not", "in", "is", "null", "order", "by", "inner", "join", "on", "desc", "round", "year", "month"],
+ "routing": {
+  "evidence": "una ventina di query con group by eseguite dal libro e quattro esercizi dell'autore, tutti da scrivere: insegna a scrivere query che raggruppano",
+  "approved": "29 dicembre 2026",
+  "lessons": {
+   "mucchi": ["skill", "una riga per casella"],
+   "primadopo": ["skill", "condizioni prima e dopo i gruppi"],
+   "funzioni": ["skill", "le cinque funzioni"],
+   "impliciti": ["skill", "la colonna che manca in group by"],
+   "distinti": ["skill", "persone, non righe"],
+   "espressioni": ["skill", "il calcolo dentro o fuori"],
+   "null": ["skill", "chi viene saltato"],
+   "unacolonna": ["skill", "per ogni"],
+   "piucolonne": ["skill", "una riga per coppia"],
+   "perespressioni": ["skill", "anno e mese"],
+   "rollup": ["skill", "quanti totali, e quali"],
+   "having": ["skill", "due filtri nella stessa query"],
+   "nascoste": ["skill", "tutti e nessuno"]
+  }
+ },
+ "not_trained": {}
+}

@@ -1,5 +1,5 @@
 {
- "next": {"topic": "database", "text": "Da studiare adesso: Learning SQL 2, creare e riempire un database, con i suoi esercizi. Poi il 3, le prime query, il 4, i filtri, il 5, i join, e il 6, gli insiemi: sono già pronti."},
+ "next": {"topic": "database", "text": "Da studiare adesso: Learning SQL 2, creare e riempire un database, con i suoi esercizi. Poi il 3, le prime query, il 4, i filtri, il 5, i join, il 6, gli insiemi, e l'8, i gruppi: sono già pronti."},
  "layers": [
   {"name": "Quello che ti distingue", "topics": ["llm", "prodotto"]},
   {"name": "Produzione", "topics": ["docker", "aws"]},
@@ -25,7 +25,7 @@
       {"id": "sql-4", "n": "4", "title": "Filtrare", "covers": "WHERE, LIKE, NULL", "theory": "https://claude.ai/artifact/U2Dq2dtm6owV63Lm3ixCFd", "workbook": "https://claude.ai/artifact/8DvdVJP5e1Znd9pjnNpykF"},
       {"id": "sql-5", "n": "5", "title": "Interrogare più tabelle", "covers": "INNER JOIN, self-join", "theory": "https://claude.ai/artifact/HmVKGJi9KgzQc3cfaYWjqM", "workbook": "https://claude.ai/artifact/CpvgG9zUdVrztbhs5QibdY"},
       {"id": "sql-6", "n": "6", "title": "Lavorare con gli insiemi", "covers": "UNION, INTERSECT, EXCEPT", "theory": "https://claude.ai/artifact/F51CSpFximTxJF7JwEc8S5", "workbook": "https://claude.ai/artifact/4Zk95uoVuvgZ1XurcmUjpR"},
-      {"id": "sql-8", "n": "8", "title": "Raggruppare e aggregare", "covers": "GROUP BY, HAVING"},
+      {"id": "sql-8", "n": "8", "title": "Raggruppare e aggregare", "covers": "GROUP BY, HAVING", "theory": "https://claude.ai/artifact/MjrGmgwGisg3CKcsgijbdz", "workbook": "https://claude.ai/artifact/Tas36oj4nCePnKvA4vFJfA"},
       {"id": "sql-9", "n": "9", "title": "Subquery", "covers": "Query dentro altre query, EXISTS"},
       {"id": "sql-10", "n": "10", "title": "Join, seconda parte", "covers": "LEFT, RIGHT, CROSS"},
       {"id": "sql-11", "n": "11", "title": "Logica condizionale", "covers": "CASE"},
