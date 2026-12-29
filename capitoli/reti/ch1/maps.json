@@ -1,0 +1,402 @@
+{
+ "mondo": {
+  "projection": "azimuthal",
+  "center": [
+   11.35,
+   46.5
+  ],
+  "size": [
+   600,
+   600
+  ],
+  "detail": "110m",
+  "tolerance": 0.35,
+  "areas": [
+   "Italy"
+  ],
+  "places": {
+   "bolzano": [
+    11.35,
+    46.5
+   ],
+   "londra": [
+    -0.13,
+    51.51
+   ],
+   "newyork": [
+    -74.0,
+    40.71
+   ],
+   "losangeles": [
+    -118.24,
+    34.05
+   ],
+   "sanpaolo": [
+    -46.63,
+    -23.55
+   ],
+   "johannesburg": [
+    28.05,
+    -26.2
+   ],
+   "mumbai": [
+    72.88,
+    19.08
+   ],
+   "singapore": [
+    103.82,
+    1.35
+   ],
+   "tokyo": [
+    139.69,
+    35.68
+   ],
+   "sydney": [
+    151.21,
+    -33.87
+   ]
+  },
+  "whole": true,
+  "grid": [
+   30,
+   30
+  ]
+ },
+ "a4": {
+  "projection": "conic",
+  "center": [
+   10.75,
+   45.45
+  ],
+  "size": [
+   960,
+   420
+  ],
+  "detail": "10m",
+  "tolerance": 0.4,
+  "show": [
+   [
+    7.1,
+    45.3
+   ],
+   [
+    14.4,
+    45.3
+   ],
+   [
+    10.75,
+    46.65
+   ],
+   [
+    10.75,
+    44.35
+   ]
+  ],
+  "areas": [],
+  "grid": [
+   1,
+   1
+  ],
+  "places": {
+   "torino": [
+    7.69,
+    45.07
+   ],
+   "milano": [
+    9.19,
+    45.46
+   ],
+   "brescia": [
+    10.22,
+    45.54
+   ],
+   "verona": [
+    10.99,
+    45.44
+   ],
+   "padova": [
+    11.88,
+    45.41
+   ],
+   "venezia": [
+    12.24,
+    45.49
+   ],
+   "trieste": [
+    13.77,
+    45.65
+   ],
+   "bolzano": [
+    11.35,
+    46.5
+   ],
+   "bologna": [
+    11.34,
+    44.49
+   ],
+   "genova": [
+    8.93,
+    44.41
+   ]
+  },
+  "routes": {
+   "fibra": [
+    "torino",
+    [
+     8.62,
+     45.45
+    ],
+    "milano",
+    [
+     9.67,
+     45.67
+    ],
+    "brescia",
+    "verona",
+    [
+     11.55,
+     45.53
+    ],
+    "padova",
+    "venezia",
+    [
+     12.84,
+     45.75
+    ],
+    [
+     13.31,
+     45.88
+    ],
+    "trieste"
+   ]
+  }
+ },
+ "oceano": {
+  "projection": "orthographic",
+  "center": [
+   -34,
+   43
+  ],
+  "size": [
+   960,
+   400
+  ],
+  "detail": "50m",
+  "show": [
+   [
+    -85,
+    37
+   ],
+   [
+    -76,
+    31
+   ],
+   [
+    -34,
+    57
+   ],
+   [
+    19,
+    38
+   ],
+   [
+    17,
+    49
+   ],
+   [
+    -34,
+    30
+   ]
+  ],
+  "areas": [
+   "Italy",
+   "Virginia"
+  ],
+  "places": {
+   "milano": [
+    9.19,
+    45.46
+   ],
+   "ashburn": [
+    -77.49,
+    39.04
+   ],
+   "virginiabeach": [
+    -75.98,
+    36.85
+   ],
+   "bilbao": [
+    -2.98,
+    43.38
+   ],
+   "marsiglia": [
+    5.37,
+    43.3
+   ],
+   "genova": [
+    8.93,
+    44.41
+   ]
+  },
+  "routes": {
+   "cavo": [
+    "ashburn",
+    "virginiabeach",
+    [
+     -71,
+     37.6
+    ],
+    [
+     -55,
+     41
+    ],
+    [
+     -35,
+     44.4
+    ],
+    [
+     -15,
+     44.6
+    ],
+    "bilbao",
+    [
+     0.8,
+     43.6
+    ],
+    "marsiglia",
+    "genova",
+    "milano"
+   ]
+  }
+ },
+ "atlantico": {
+  "projection": "orthographic",
+  "center": [
+   -34,
+   46
+  ],
+  "size": [
+   960,
+   420
+  ],
+  "detail": "50m",
+  "show": [
+   [
+    -80,
+    42
+   ],
+   [
+    -74,
+    34
+   ],
+   [
+    -34,
+    60
+   ],
+   [
+    12,
+    41
+   ],
+   [
+    9,
+    52
+   ],
+   [
+    -34,
+    33
+   ]
+  ],
+  "areas": [
+   "Massachusetts",
+   "France"
+  ],
+  "places": {
+   "amherst": [
+    -72.52,
+    42.37
+   ],
+   "boston": [
+    -71.06,
+    42.36
+   ],
+   "newyork": [
+    -74.0,
+    40.71
+   ],
+   "parigi": [
+    2.35,
+    48.86
+   ],
+   "londra": [
+    -0.13,
+    51.51
+   ]
+  },
+  "routes": {
+   "terra": [
+    "amherst",
+    "boston"
+   ],
+   "mare": [
+    "boston",
+    [
+     -72.6,
+     41.3
+    ],
+    "newyork",
+    [
+     -68,
+     40.2
+    ],
+    [
+     -52,
+     43.6
+    ],
+    [
+     -30,
+     48.6
+    ],
+    [
+     -12,
+     49.6
+    ],
+    [
+     -4.5,
+     49.2
+    ],
+    "parigi"
+   ]
+  }
+ },
+ "globo": {
+  "projection": "orthographic",
+  "center": [
+   -50,
+   0
+  ],
+  "size": [
+   400,
+   400
+  ],
+  "detail": "110m",
+  "tolerance": 0.4,
+  "areas": [
+   "Italy"
+  ],
+  "grid": [
+   30,
+   30
+  ],
+  "places": {
+   "italia": [
+    11.35,
+    46.5
+   ],
+   "kenya": [
+    36.82,
+    -1.29
+   ]
+  },
+  "whole": true
+ }
+}

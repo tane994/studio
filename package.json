@@ -1,0 +1,12 @@
+{
+  "name": "studio",
+  "private": true,
+  "description": "Strumenti per ricostruire le pagine dei capitoli",
+  "dependencies": {
+    "@fontsource/ibm-plex-sans": "6.0.1",
+    "@fontsource/jetbrains-mono": "6.0.1",
+    "esbuild": "0.28.2",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  }
+}

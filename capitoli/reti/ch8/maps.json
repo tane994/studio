@@ -1,0 +1,9 @@
+{
+ "nord": {
+  "projection": "conic", "center": [10.55, 45.25], "size": [960, 520], "detail": "10m",
+  "show": [[6.5, 47.0], [14.3, 47.0], [6.9, 43.45], [14.2, 43.45]],
+  "areas": [], "grid": [2, 2],
+  "places": { "bolzano": [11.35, 46.5], "verona": [10.99, 45.44], "milano": [9.19, 45.46], "genova": [8.93, 44.41], "torino": [7.69, 45.07], "bologna": [11.34, 44.49], "venezia": [12.34, 45.44], "firenze": [11.26, 43.77] },
+  "routes": { "chat": ["bolzano", [11.12, 46.07], "verona", "milano", "genova"] }
+ }
+}

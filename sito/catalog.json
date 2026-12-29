@@ -1,0 +1,51 @@
+{
+ "next": {"topic": "database", "text": "Prossimo capitolo da preparare: Learning SQL 2, creare e riempire un database."},
+ "layers": [
+  {"name": "Quello che ti distingue", "topics": ["llm", "prodotto"]},
+  {"name": "Produzione", "topics": ["docker", "aws"]},
+  {"name": "Visione d'insieme", "topics": ["system-design", "sicurezza"]},
+  {"name": "Mestiere", "topics": ["typescript", "react", "backend", "test"]},
+  {"name": "Fondamenta", "topics": ["networking", "database", "sistemi", "algoritmi"]}
+ ],
+ "topics": {
+  "networking": {"n": 1, "name": "Networking", "about": "Cosa succede fra un clic e la risposta: latenza, HTTP, DNS, CDN, TCP, IP, data center, TLS.", "books": [
+    {"title": "Computer Networking, Kurose e Ross", "note": "Le sezioni scelte per il system design. L'ordine di lettura consigliato parte dal capitolo 2.", "chapters": [
+      {"id": "reti-2", "n": "2", "title": "Il livello applicativo", "covers": "HTTP, cache, DNS, CDN", "theory": "https://claude.ai/artifact/Q45pr5xF7bYTveo47J61YB"},
+      {"id": "reti-1", "n": "1", "title": "Dove se ne va il tempo", "covers": "Ritardi, code, throughput", "theory": "https://claude.ai/artifact/RcwX1Ni1zPZYheVadkTtG8"},
+      {"id": "reti-3", "n": "3", "title": "Il livello di trasporto", "covers": "UDP, TCP, QUIC", "theory": "https://claude.ai/artifact/RoxMy7N95vJvWJXAYA4iSH"},
+      {"id": "reti-4", "n": "4", "title": "IP e gli indirizzi", "covers": "Subnet, NAT, IPv6", "theory": "https://claude.ai/artifact/8782f6rVu1igAeG1fqMwvH"},
+      {"id": "reti-8", "n": "8", "title": "Parlare in segreto davanti a tutti", "covers": "Crittografia, firme, TLS", "theory": "https://claude.ai/artifact/Kd2oWrCjrajKMdmuG7UhME"},
+      {"id": "reti-6", "n": "6", "title": "Data center e il viaggio di una richiesta", "covers": "Load balancing, da Invio alla pagina", "theory": "https://claude.ai/artifact/SDLwVF9zKdGKqNK5QJ9Jc1"}
+    ]}]},
+  "database": {"n": 2, "name": "Database", "level": "A fondo", "first": true, "about": "Scrivere le query da zero e saper spiegare schema, indici, query plan, transazioni, paginazione e N+1. Non amministrare un server.", "books": [
+    {"title": "Learning SQL, Beaulieu", "chapters": [
+      {"id": "sql-1", "n": "1", "title": "Da dove vengono le tabelle", "covers": "Modello relazionale, chiavi", "theory": "https://claude.ai/artifact/SEXZj2QybKaG5gRrSdR8js", "workbook": "https://claude.ai/artifact/SjsipKWqCA5M1XJUSfFVLJ"},
+      {"id": "sql-2", "n": "2", "title": "Creare e riempire un database", "covers": "CREATE, INSERT, UPDATE, DELETE"},
+      {"id": "sql-3", "n": "3", "title": "Le prime query", "covers": "SELECT, FROM, ORDER BY"},
+      {"id": "sql-4", "n": "4", "title": "Filtrare", "covers": "WHERE, LIKE, NULL"},
+      {"id": "sql-5", "n": "5", "title": "Interrogare più tabelle", "covers": "INNER JOIN, self-join"},
+      {"id": "sql-6", "n": "6", "title": "Lavorare con gli insiemi", "covers": "UNION, INTERSECT, EXCEPT"},
+      {"id": "sql-8", "n": "8", "title": "Raggruppare e aggregare", "covers": "GROUP BY, HAVING"},
+      {"id": "sql-9", "n": "9", "title": "Subquery", "covers": "Query dentro altre query, EXISTS"},
+      {"id": "sql-10", "n": "10", "title": "Join, seconda parte", "covers": "LEFT, RIGHT, CROSS"},
+      {"id": "sql-11", "n": "11", "title": "Logica condizionale", "covers": "CASE"},
+      {"id": "sql-b", "n": "B", "title": "LIMIT e upsert", "covers": "Dall'appendice"}
+    ]},
+    {"title": "Just Use Postgres!, Magda", "note": "Capitoli 2, 3 e 4. Il 3 (window function e CTE) viene subito dopo Learning SQL.", "todo": "Serve il PDF"},
+    {"title": "SQL Performance Explained, Winand", "note": "Quasi tutto: B+ tree, indici su più colonne, N+1, paginazione.", "todo": "Serve il PDF"},
+    {"title": "Designing Data-Intensive Applications, 2ª ed.", "note": "Capitoli 3, 4 e 8. Gli altri servono per il system design.", "todo": "Serve il PDF"}
+  ]},
+  "sistemi": {"n": 3, "name": "Sistemi operativi e concorrenza", "level": "Basi", "about": "Processi e thread, memoria, race condition, deadlock, event loop. Servono a capire server e container."},
+  "algoritmi": {"n": 4, "name": "Algoritmi e strutture dati", "level": "Solido", "about": "Big-O, hash map, alberi, grafi, heap, ricerca binaria, two pointers, sliding window, BFS e DFS. Un po' alla volta, lungo tutto il percorso."},
+  "typescript": {"n": 5, "name": "TypeScript", "level": "A fondo", "first": true, "about": "Async, generics, narrowing, validazione dei dati in ingresso."},
+  "react": {"n": 6, "name": "React", "level": "A fondo", "first": true, "about": "Dove mettere lo stato, quando un effect non serve, loading, errore e vuoto, filtri nell'URL, performance, accessibilità. Con flexbox, grid e Next.js."},
+  "backend": {"n": 7, "name": "Backend", "level": "A fondo", "about": "API REST, paginazione, permessi, job in background e webhook con NestJS e PostgreSQL. È qui che alleni l'OOP."},
+  "test": {"n": 8, "name": "Test", "level": "Solido", "about": "Vitest per la logica e i componenti, Playwright per i percorsi interi."},
+  "system-design": {"n": 9, "name": "System design", "level": "Solido", "first": true, "about": "Cache, code, repliche e partizioni, consistenza, idempotenza, rate limiting, stime di carico, cosa succede quando un pezzo cade."},
+  "sicurezza": {"n": 10, "name": "Sicurezza web", "level": "Basi", "about": "Sessioni, JWT, OAuth, permessi, XSS, CSRF, injection. Crittografia e TLS sono già nel capitolo 8 di networking."},
+  "docker": {"n": 11, "name": "Docker e CI/CD", "level": "Solido", "about": "Immagini, build multi-stage, compose. GitHub Actions: test, build, deploy, rollback."},
+  "aws": {"n": 12, "name": "AWS e osservabilità", "level": "Basi", "about": "Container, database gestito, S3, permessi, segreti. Log, metriche, trace, errori."},
+  "llm": {"n": 13, "name": "LLM ed evals", "level": "A fondo", "about": "Output strutturato, streaming, tool use, RAG, agenti, MCP, costi e latenza, prompt injection. Evals. Con Python e FastAPI."},
+  "prodotto": {"n": 14, "name": "Prodotto", "about": "Parlare con gli utenti, scrivere una specifica di una pagina, tagliare lo scope, leggere activation e retention, fare esperimenti, basi di UX."}
+ }
+}

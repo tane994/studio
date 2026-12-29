@@ -1,0 +1,37 @@
+{
+  "theory": "../ch1",
+  "aim": "Riconoscere come sono legate le informazioni e che cosa tocca una modifica, sentire quando una spiegazione non regge, seguire una query dal codice alle pagine del disco e ritorno, dividere un foglio in tabelle, difendere le scelte. Nessuna query da scrivere: il capitolo le fa solo vedere.",
+  "knows": ["TypeScript"],
+  "routing": {
+    "evidence": "0 comandi eseguiti, 0 esercizi dell'autore, 6 rimandi ad altri capitoli. Il capitolo 2 ha 27 comandi, il 3 ne ha 26 e 4 esercizi: è lì che si comincia a scrivere",
+    "approved": "28 dicembre 2026, in chat: «fammi capitolo 1», in risposta alla tabella con i quattro tipi di lezione e gli esercizi di ciascuno",
+    "lessons": {
+      "inizio": ["idea", "che cosa sono client e server, e di che cosa parla il libro"],
+      "carta": ["idea", "perché la carta non bastava più, e che cos'è un indice"],
+      "nastri": ["idea", "da dove viene la fatica di leggere dal disco"],
+      "albero": ["idea", "il modello gerarchico, e che cosa non riesce a dire"],
+      "rete": ["idea", "il modello a rete, e chi deve conoscere la strada"],
+      "tabelle": ["idea", "l'idea di Codd: un valore ripetuto al posto di un filo"],
+      "chiave": ["model", "che cosa può fare da chiave, e che cosa no"],
+      "esterna": ["model", "come una tabella ne indica un'altra"],
+      "ripetere": ["model", "che cosa si può ripetere, e che cosa va in un posto solo"],
+      "strada": ["mechanism", "la ricerca a mano, un passo alla volta"],
+      "parole": ["model", "entità, colonna, riga: le parole per descrivere un progetto"],
+      "sql": ["idea", "la storia della lingua"],
+      "chiusura": ["mechanism", "entra una tabella, esce una tabella"],
+      "classi": ["shown", "un create e un insert di esempio, spiegati per davvero nel capitolo 2"],
+      "dizionario": ["idea", "il database che descrive sé stesso: torna nel capitolo 15"],
+      "ottimizzatore": ["mechanism", "chi sceglie la strada, e con quale conto"],
+      "programmi": ["idea", "come un programma parla con il database"],
+      "query": ["shown", "una query già scritta, letta riga per riga"],
+      "clausole": ["shown", "select, from e where, per nome: si scrivono dal capitolo 3"],
+      "modifiche": ["shown", "insert, update e delete, visti una volta: il capitolo 2"],
+      "server": ["idea", "quale prodotto usa il libro"]
+    }
+  },
+  "not_trained": {
+    "inizio": "dà le parole che servono a leggere il resto: tornano in tutti gli esercizi",
+    "sql": "da dove viene il nome della lingua, e in che anno è uscita ogni edizione: si sa, non si ragiona",
+    "server": "quale prodotto usa il libro: quello che cambia fra un server e l'altro si vede quando si scrive"
+  }
+}

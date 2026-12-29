@@ -1,0 +1,207 @@
+{
+ "costa": {
+  "projection": "conic",
+  "center": [
+   -76,
+   38.4
+  ],
+  "size": [
+   960,
+   600
+  ],
+  "detail": "50m",
+  "show": [
+   [
+    -87.2,
+    38.4
+   ],
+   [
+    -64.9,
+    38.4
+   ],
+   [
+    -76,
+    44.6
+   ],
+   [
+    -76,
+    31.4
+   ]
+  ],
+  "areas": [
+   "Massachusetts",
+   "Virginia",
+   "South Carolina"
+  ],
+  "grid": [
+   5,
+   5
+  ],
+  "places": {
+   "amherst": [
+    -72.52,
+    42.37
+   ],
+   "boston": [
+    -71.06,
+    42.36
+   ],
+   "hartford": [
+    -72.68,
+    41.76
+   ],
+   "albany": [
+    -73.76,
+    42.65
+   ],
+   "newyork": [
+    -74.0,
+    40.71
+   ],
+   "philadelphia": [
+    -75.16,
+    39.95
+   ],
+   "pittsburgh": [
+    -79.99,
+    40.44
+   ],
+   "washington": [
+    -77.04,
+    38.9
+   ],
+   "ashburn": [
+    -77.49,
+    39.04
+   ],
+   "richmond": [
+    -77.44,
+    37.54
+   ],
+   "charlotte": [
+    -80.84,
+    35.23
+   ],
+   "raleigh": [
+    -78.64,
+    35.78
+   ],
+   "moncks": [
+    -80.03,
+    33.06
+   ]
+  },
+  "routes": {
+   "scuola-r1": [
+    "amherst",
+    "hartford"
+   ],
+   "r1-dns": [
+    "hartford",
+    "boston"
+   ],
+   "r1-r3": [
+    "hartford",
+    "newyork",
+    "philadelphia"
+   ],
+   "r3-g1": [
+    "philadelphia",
+    "ashburn"
+   ],
+   "g1-web": [
+    "ashburn",
+    "richmond",
+    "raleigh",
+    "moncks"
+   ]
+  }
+ },
+ "europa": {
+  "projection": "conic",
+  "center": [
+   6,
+   48.6
+  ],
+  "size": [
+   960,
+   560
+  ],
+  "detail": "50m",
+  "show": [
+   [
+    -10.5,
+    54.5
+   ],
+   [
+    19.8,
+    59.6
+   ],
+   [
+    -5,
+    42
+   ],
+   [
+    17.5,
+    42
+   ],
+   [
+    6,
+    42
+   ],
+   [
+    6,
+    59.6
+   ]
+  ],
+  "areas": [
+   "Italy"
+  ],
+  "places": {
+   "milano": [
+    9.19,
+    45.46
+   ],
+   "zurigo": [
+    8.54,
+    47.37
+   ],
+   "francoforte": [
+    8.68,
+    50.11
+   ],
+   "parigi": [
+    2.35,
+    48.86
+   ],
+   "dublino": [
+    -6.26,
+    53.35
+   ],
+   "londra": [
+    -0.12,
+    51.5
+   ],
+   "stoccolma": [
+    18.07,
+    59.33
+   ],
+   "bergamo": [
+    9.67,
+    45.7
+   ],
+   "piacenza": [
+    9.7,
+    45.05
+   ],
+   "torino": [
+    7.69,
+    45.07
+   ],
+   "ashburn": [
+    -77.49,
+    39.04
+   ]
+  }
+ }
+}

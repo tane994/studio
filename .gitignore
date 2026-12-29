@@ -1,0 +1,10 @@
+# Restano fuori dalla repo pubblica: i libri e i loro indici con le didascalie, le skill
+libri/
+skill/
+outline.json
+*.pdf
+
+node_modules/
+dist/
+dist-sito/
+.DS_Store

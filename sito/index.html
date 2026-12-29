@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8"><title>Il mio percorso di studio</title>
+<meta name="claude:search" content="Sito di studio per diventare full stack e product engineer: una roadmap di 14 materie disegnata come una casa a strati, con dentro i capitoli interattivi di networking e SQL e gli esercizi. Si sceglie una materia, si apre un capitolo e si segna quello che si è studiato: le finestre si accendono. Tema scuro. Study hub, roadmap, indice dei corsi.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap">
+<style>
+:root{color-scheme:dark;--app:#010409;--panel:#0d1117;--inset:#161b22;--line:#21262d;--line2:#30363d;--head:#e6edf3;--text:#c9d1d9;--dim:#8b949e;--blue:#58a6ff;--sel:#1c2d4a;--lit:#ffd27a;--green:#34d399}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--app);color:var(--text);font:16px/1.55 "IBM Plex Sans",-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+[hidden]{display:none!important}
+a{color:var(--blue)}h1,h2,h3,p,ol,ul{margin:0}
+:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;padding:8px 14px;border:1px solid var(--line2);border-radius:8px;background:var(--inset);color:var(--text);font:inherit;font-size:15px;font-weight:600;line-height:1.25;text-decoration:none;cursor:pointer}
+.btn:hover{border-color:var(--dim)}.btn.go{background:#238636;border-color:#2ea043;color:#fff}
+.btn[aria-pressed=true]{background:#0f2a1c;border-color:#2ea043;color:#a7f3d0}.btn:disabled{opacity:.5;cursor:default}
+#home{max-width:1240px;margin:auto;padding:24px 24px 64px}
+.top{display:flex;flex-wrap:wrap;gap:16px 32px;align-items:end;justify-content:space-between;margin-bottom:24px}
+h1{font-size:clamp(30px,4.4vw,42px);line-height:1.08;letter-spacing:-.015em;color:var(--head)}
+.top p{margin-top:8px;color:var(--dim);max-width:62ch}
+.cols{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:28px;align-items:start}
+.house{border-radius:14px;overflow:hidden;background:linear-gradient(#0b1a33,#16304f 70%,#1d3b5c)}
+.house svg{display:block;width:100%;height:auto}
+.floor{margin:0 7%;padding:5px 10px 8px;background:#26364a;border-top:5px solid #3b4f68}
+.floor h2{margin:0 2px 4px;font-size:13px;font-weight:600;color:#b6c5d6}
+.rooms{display:grid;grid-template-columns:repeat(auto-fit,minmax(118px,1fr));gap:7px}
+.floor.under{margin:0;padding:10px 7% 18px;background:linear-gradient(#3a2d25,#241b17);border-top:7px solid #4c7a4a}
+.under h2{color:#d8c4b4}
+.room{display:flex;flex-direction:column;justify-content:space-between;gap:5px;min-height:62px;padding:7px 10px;border:2px solid transparent;border-radius:5px;background:#131d2a;color:var(--text);font:inherit;font-size:14.5px;font-weight:600;line-height:1.25;text-align:left;cursor:pointer}
+.under .room{background:#17110e}
+.room:hover{border-color:#6f8096}.room[aria-pressed=true]{border-color:var(--blue);color:#fff}
+.wins{display:flex;flex-wrap:wrap;gap:4px}.wins i{width:11px;height:14px;border-radius:2px;background:#2b3a4d;box-shadow:inset 0 0 0 1px #3f5168}
+.under .wins i{background:#33281f;box-shadow:inset 0 0 0 1px #57463a}
+.wins i.ready{box-shadow:inset 0 0 0 2px #c99b45}.wins i.on{background:var(--lit)!important;box-shadow:0 0 9px #ffd27a88}
+.room small,.key{font-size:13px;font-weight:400;color:#9fb0c3}.under .room small{color:#bba798}
+.key{display:flex;flex-wrap:wrap;gap:6px 18px;margin:12px 2px 0;color:var(--dim)}.key span{display:flex;gap:7px;align-items:center}
+#topic h2{font-size:28px;line-height:1.15;color:var(--head)}
+#topic .lvl{margin:6px 0 10px;font-size:14px;color:var(--dim)}
+.book{margin-top:22px}.book h3{font-size:17px;color:var(--head)}.book>p{font-size:14.5px;color:var(--dim)}
+.book ul{list-style:none;padding:0;margin-top:8px;border-top:1px solid var(--line)}
+.ch{display:grid;grid-template-columns:28px minmax(0,1fr) auto;gap:4px 10px;align-items:center;padding:9px 0;border-bottom:1px solid var(--line)}
+.ch>b{color:var(--blue);font-weight:600}.ch strong{display:block;line-height:1.3;color:var(--head);font-weight:600}.ch small{font-size:14px;color:var(--dim)}
+.ch.off strong{color:var(--dim);font-weight:500}.ch.off>b{color:var(--dim)}
+.act{display:flex;flex-wrap:wrap;gap:6px;justify-content:end}
+.ch .tick{width:44px;padding:0;font-size:18px}
+.msg{margin-top:14px;font-size:14px;color:#f0b76a}
+.how{margin-top:52px;padding-top:28px;border-top:1px solid var(--line)}.how h2{font-size:24px;color:var(--head);margin-bottom:14px}
+.how ol{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:18px;padding:0;list-style:none}.how li{font-size:15px;border-top:3px solid var(--blue);padding-top:10px}.how b{display:block;color:var(--head);font-size:17px}
+#reader{height:100%;display:flex;flex-direction:column}
+.bar{flex:none;display:flex;gap:10px;align-items:center;padding:6px 14px;background:var(--panel);border-bottom:1px solid var(--line)}
+.bar strong{flex:1;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;color:var(--head)}
+#frame{flex:1;min-height:0}#frame>div{height:100%}#frame iframe{display:block;width:100%;height:100%;border:0}
+.wait{padding:40px 24px;max-width:60ch}.wait .btn{margin-top:14px}
+@media(max-width:900px){.cols{grid-template-columns:minmax(0,1fr)}.how ol{grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}}
+@media(max-width:600px){#home{padding:24px 16px 48px}.floor{margin:0 4%}.floor.under{padding-inline:4%}.ch{grid-template-columns:24px minmax(0,1fr)}.act{grid-column:2;justify-content:start}.bar{flex-wrap:wrap}.bar strong{flex:1 1 60%;font-size:15px}.bar .btn{font-size:14px;padding:8px 10px}}
+</style></head><body>
+<main id="home">
+ <div class="top"><div><h1>Il mio percorso di studio</h1><p>Quattordici materie, dalle fondamenta in su. Ogni finestra è un capitolo: si accende quando l'hai studiato.</p></div><button class="btn go" id="resume" hidden></button></div>
+ <div class="cols">
+  <div><div class="house" id="house"><p class="wait">Carico il percorso…</p></div>
+   <p class="key wins"><span><i class="on"></i>studiato</span><span><i class="ready"></i>pronto da aprire</span><span><i></i>da preparare</span></p><p class="msg" id="msg" role="status" hidden></p></div>
+  <section id="topic" aria-live="polite"></section>
+ </div>
+ <section class="how"><h2>Come si chiude una materia</h2><ol>
+  <li><b>Teoria</b>Completa e disegnata, seguendo il libro.</li><li><b>Esercizi</b>Dal leggere allo scrivere da zero, con la soluzione spiegata.</li><li><b>Domande da colloquio</b>Risposta buona, errore tipico, domande dopo.</li><li><b>Ripasso</b>Le stesse domande qualche giorno dopo.</li><li><b>Simulazione in chat</b>Chiusa quando reggi tre «perché» di fila.</li></ol></section>
+</main>
+<div id="reader" hidden><div class="bar"><a class="btn" id="back" href="#home">← Percorso</a><strong id="title"></strong><a class="btn" id="apart" target="_blank" rel="noopener">Apri a parte ↗</a><button class="btn" id="done"></button></div><div id="frame"></div></div>
+<script type="module">
+const $ = (i) => document.getElementById(i), KEY = "percorso:v1";
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
+let cat, topic, open = null, shown = null, db = null, canSave = false, state = { done: {}, last: null };
+// On the web (scripts/pubblica.mjs adds data-web) the chapters are pages of this same site and the progress lives in the browser; as a Claude artifact they are embeds and a database
+const web = "web" in document.documentElement.dataset;
+if (web) state = { done: Object.fromEntries([1, 2, 3, 4, 6, 8].map((n) => ["reti-" + n, "2026-12-28"])), last: "reti-1" }; // where the artifact stood on the day of the move
+try { state = { ...state, ...JSON.parse(localStorage.getItem(KEY)) }; } catch {}
+const cache = () => { try { localStorage.setItem(KEY, JSON.stringify(state)); } catch {} };
+const say = (t) => { $("msg").hidden = !t; $("msg").textContent = t || ""; };
+const chapters = (t) => (cat.topics[t].books || []).flatMap((b) => b.chapters || []);
+const find = (id) => { for (const t in cat.topics) for (const c of chapters(t)) {
+  if (c.id === id && c.theory) return { ...c, t, page: web ? pageOf(id) : c.theory };
+  if (web && c.workbook && c.id + "-esercizi" === id) return { ...c, id, t, title: c.title + ": esercizi", page: pageOf(id) };
+} };
+// reti-1 is capitoli/reti/ch1, sql-1-esercizi is capitoli/sql/ch1x: the same rule is in scripts/pubblica.mjs
+const pageOf = (id) => "capitoli/" + id.replace("-esercizi", "x").replace("-", "/ch") + "/";
+
+// ---- progress: one document per finished item, progress/<id> or progress/<id>-esercizi. state/last is the last chapter opened
+async function toggle(id) {
+  if (!canSave) return;
+  const was = state.done[id];
+  was ? delete state.done[id] : (state.done[id] = new Date().toISOString());
+  cache(); draw();
+  try { const d = db && db.doc("progress/" + id); if (d) await (was ? d.delete() : d.set({ done: true, at: state.done[id] })); if (!web) say(""); }
+  catch (e) { console.error(e); was ? (state.done[id] = was) : delete state.done[id]; cache(); draw(); say("Non sono riuscito a salvare. Riprova fra poco."); }
+}
+async function connect() {
+  if (web) { canSave = true; say("I progressi e le risposte sono salvati in questo browser."); return draw(); }
+  const local = () => { if (canSave) return; canSave = true; say("Per ora i progressi restano solo in questo browser."); draw(); };
+  const timer = setTimeout(local, 10000);
+  try {
+    db = (await window.claude?.use?.("db")) || null;
+    if (!db) { clearTimeout(timer); return local(); }
+    db.collection("progress").onSnapshot((s) => {
+      if (s.metadata?.fromCache && !s.docs.length) return;
+      clearTimeout(timer);
+      state.done = Object.fromEntries(s.docs.map((d) => [d.id, d.data().at || "1"])); canSave = true; say(""); cache(); draw();
+    }, (e) => { console.error(e); clearTimeout(timer); db = null; local(); });
+    const l = await db.doc("state/last").get(); if (l.exists && !open) { state.last = l.data().id; draw(); }
+  } catch (e) { console.error(e); clearTimeout(timer); db = null; local(); }
+}
+
+// ---- home
+// Only touch the page when something changed: a redraw between press and release would lose the click
+const put = (i, html) => { if ($(i).dataset.html !== html) { $(i).innerHTML = html; $(i).dataset.html = html; } };
+function draw() {
+  if (!cat) return;
+  const room = (id) => { const t = cat.topics[id], c = chapters(id), n = c.filter((x) => state.done[x.id]).length;
+    return `<button class="room" id="room-${id}" data-topic="${id}" aria-pressed="${id === topic}"><span>${t.n}. ${esc(t.name)}</span>${c.length ? `<span class="wins" role="img" aria-label="${n} capitoli studiati su ${c.length}">${c.map((x) => `<i class="${state.done[x.id] ? "on" : x.theory ? "ready" : ""}"></i>`).join("")}</span>` : `<small>${t.first ? "Fra le prime da fare" : "Da preparare"}</small>`}</button>`; };
+  const focus = document.activeElement?.id;
+  put("house", `<svg viewBox="0 0 600 92" aria-hidden="true"><circle cx="520" cy="26" r="12" fill="#dfe9f5"/><g fill="#9fb6d1"><circle cx="60" cy="24" r="1.6"/><circle cx="130" cy="52" r="1.2"/><circle cx="205" cy="16" r="1.4"/><circle cx="420" cy="18" r="1.3"/><circle cx="568" cy="62" r="1.5"/></g><path d="M432 60V30h26v44z" fill="#4a3630"/><path d="M432 30h26v5h-26z" fill="#6b4d43"/><path d="M22 92 300 14 578 92z" fill="#7a3f35"/><path d="M300 14 578 92H300z" fill="#653229"/><circle cx="300" cy="62" r="13" fill="#26364a"/><path d="M300 49v26M287 62h26" stroke="#7a3f35" stroke-width="3"/></svg>` + cat.layers.map((l, i) => `<div class="floor ${i === cat.layers.length - 1 ? "under" : ""}"><h2>${esc(l.name)}</h2><div class="rooms">${l.topics.map(room).join("")}</div></div>`).join(""));
+  const t = cat.topics[topic];
+  const tick = (id, what) => `<button class="btn tick" id="tick-${id}" data-tick="${id}" aria-pressed="${!!state.done[id]}" aria-label="${what}" title="${what}" ${canSave ? "" : "disabled"}>${state.done[id] ? "✓" : "○"}</button>`;
+  const row = (c) => `<li class="ch ${c.theory ? "" : "off"}"><b>${esc(c.n)}</b><span><strong>${esc(c.title)}</strong><small>${esc(c.covers)}</small></span><span class="act">${c.theory ? `<a class="btn" href="#${c.id}">Teoria</a>${tick(c.id, "Teoria studiata")}` : `<small>Da preparare</small>`}${c.workbook ? `${web ? `<a class="btn" href="#${c.id}-esercizi">Esercizi</a>` : `<a class="btn" href="${esc(c.workbook)}" target="_blank" rel="noopener">Esercizi ↗</a>`}${tick(c.id + "-esercizi", "Esercizi fatti")}` : ""}</span></li>`;
+  put("topic", `<h2>${esc(t.name)}</h2><p class="lvl">${[t.level && "Livello: " + t.level.toLowerCase(), t.first && "fra le prime da fare"].filter(Boolean).map(esc).join(" · ")}</p><p>${esc(t.about)}</p>` + (t.books || []).map((b) => `<div class="book"><h3>${esc(b.title)}</h3>${b.note || b.todo ? `<p>${esc([b.note, b.todo && b.todo + "."].filter(Boolean).join(" "))}</p>` : ""}${b.chapters ? `<ul>${b.chapters.map(row).join("")}</ul>` : ""}</div>`).join("") + (t.books ? "" : `<div class="book"><p>Per questa materia non c'è ancora niente da aprire.</p></div>`) + (cat.next.topic === topic ? `<p class="lvl" style="margin-top:16px">${esc(cat.next.text)}</p>` : ""));
+  const last = state.last && find(state.last);
+  $("resume").hidden = !last; if (last) $("resume").textContent = `Riprendi: ${last.title}`;
+  if (open) { const on = !!state.done[open.id]; $("done").textContent = on ? "✓ Studiato" : "Segna come studiato"; $("done").setAttribute("aria-pressed", on); $("done").disabled = !canSave; }
+  if (focus && document.activeElement?.id !== focus) $(focus)?.focus({ preventScroll: true });
+}
+
+// ---- reader: the chapter itself, live, in the page
+async function read(c) {
+  $("title").textContent = `${cat.topics[c.t].name} ${c.n}. ${c.title}`; $("apart").href = c.page; $("back").href = "#" + c.t;
+  if (web) {
+    const f = document.createElement("iframe"); f.title = c.title; f.src = c.page;
+    // a link inside the chapter can lead to another one: the title and the tick must follow it
+    f.onload = () => { const to = Object.keys(cat.topics).flatMap(chapters).flatMap((x) => [x.id, x.id + "-esercizi"]).find((id) => new URL(pageOf(id), location.href).pathname === f.contentWindow.location.pathname); if (to && to !== c.id && find(to)) location.replace("#" + to); };
+    $("frame").replaceChildren(f);
+    shown = { id: c.id }; state.last = c.id; cache(); return;
+  }
+  const box = document.createElement("div"); box.title = c.title;
+  box.innerHTML = `<div class="wait"><p>Se il capitolo non compare qui, aprilo nella sua pagina.</p><a class="btn go" href="${esc(c.theory)}" target="_blank" rel="noopener">Apri «${esc(c.title)}» ↗</a></div>`;
+  $("frame").replaceChildren(box);
+  const mine = (shown = { id: c.id });
+  state.last = c.id; cache(); db?.doc("state/last").set({ id: c.id }).catch(console.error);
+  try {
+    const embed = await window.claude?.use?.("embed"); if (shown !== mine) return;
+    const h = await embed?.render?.(box, { server: "Artifacts", tool: "render_artifact", input: { slug: c.theory }, theme: "dark" });
+    if (shown !== mine) h?.remove?.(); else mine.h = h;
+  } catch (e) { console.error(e); }
+}
+function route() {
+  const id = location.hash.slice(1), c = find(id);
+  if (cat.topics[id]) topic = id;
+  if (c) topic = c.t;
+  if (!c || shown?.id !== c.id) { shown?.h?.remove?.(); shown = null; $("frame").replaceChildren(); }
+  open = c || null; $("home").hidden = !!c; $("reader").hidden = !c;
+  if (c && !shown) read(c);
+  draw(); if (c) scrollTo(0, 0);
+}
+document.addEventListener("click", (e) => {
+  const r = e.target.closest("[data-topic]"), t = e.target.closest("[data-tick]");
+  if (t) toggle(t.dataset.tick);
+  if (r) { topic = r.dataset.topic; location.hash = topic; draw(); if (innerWidth <= 900) $("topic").scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" }); }
+});
+$("resume").onclick = () => { location.hash = state.last; };
+$("done").onclick = () => open && toggle(open.id);
+addEventListener("hashchange", route);
+try { const r = await fetch("catalog.json"); if (!r.ok) throw Error(r.status); cat = await r.json(); topic = cat.next.topic; route(); connect(); }
+catch (e) { console.error(e); $("house").innerHTML = `<p class="wait">Il percorso non si è caricato. Ricarica la pagina.</p>`; }
+</script></body></html>
