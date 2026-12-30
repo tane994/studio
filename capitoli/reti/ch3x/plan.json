@@ -1,0 +1,88 @@
+{
+ "theory": "../ch3",
+ "aim": "Davanti a una connessione che va piano, si ferma o non si apre, dire chi la sta frenando: leggere i numeri di una cattura, prevedere quando riparte un segmento, scegliere fra TCP, UDP e QUIC sapendo che cosa si perde.",
+ "knows": [],
+ "routing": {
+  "evidence": "nessun comando da scrivere; i problemi degli autori chiedono di seguire numeri di sequenza, timer e finestre. 11 lezioni di meccanismi, 8 di idee",
+  "approved": "29 dicembre 2026",
+  "lessons": {
+   "inizio": [
+    "idea",
+    "ACK, timer, numeri, pipelining: servono a riconoscere un doppione"
+   ],
+   "3.1": [
+    "idea",
+    "chi lavora ai bordi e chi in mezzo"
+   ],
+   "3.1.1": [
+    "idea",
+    "che cosa si può promettere partendo da una rete che non promette"
+   ],
+   "3.1.2": [
+    "idea",
+    "IP, UDP e TCP: chi garantisce che cosa"
+   ],
+   "3.3": [
+    "idea",
+    "quattro motivi per scegliere UDP"
+   ],
+   "3.3b": [
+    "idea",
+    "chi usa UDP, e quanto costa non frenare"
+   ],
+   "3.3.1": [
+    "mechanism",
+    "la lunghezza e i suoi otto byte"
+   ],
+   "3.3.2": [
+    "mechanism",
+    "dove nasce un errore e chi lo vede"
+   ],
+   "3.5.1": [
+    "mechanism",
+    "handshake, buffer, MSS e MTU"
+   ],
+   "3.5.2": [
+    "mechanism",
+    "i campi dell'header, letti in una cattura"
+   ],
+   "3.5.2b": [
+    "mechanism",
+    "numeri che contano i byte, fino al primo buco"
+   ],
+   "3.5.3": [
+    "mechanism",
+    "stima, scarto, timeout"
+   ],
+   "3.5.4": [
+    "mechanism",
+    "che cosa riparte, e quando"
+   ],
+   "3.5.4b": [
+    "mechanism",
+    "tre duplicati, o un'attesa che raddoppia"
+   ],
+   "3.5.5": [
+    "mechanism",
+    "la finestra segue chi legge"
+   ],
+   "3.5.6": [
+    "mechanism",
+    "tre segmenti per aprire, quattro per chiudere, TIME_WAIT"
+   ],
+   "3.5.6b": [
+    "mechanism",
+    "rifiuto, silenzio, connessioni a metà"
+   ],
+   "3.8": [
+    "idea",
+    "la versione la sceglie chi spedisce"
+   ],
+   "3.8b": [
+    "mechanism",
+    "giri risparmiati, stream indipendenti"
+   ]
+  }
+ },
+ "not_trained": {}
+}
