@@ -1,0 +1,140 @@
+{
+ "theory": "../ch8",
+ "aim": "Dire quale protezione manca e quale attrezzo serve, trovare gli errori in un pezzo di codice, in un certificato e in un protocollo, prevedere che cosa riesce a Trudy, e spiegare a un colloquio che cosa garantisce HTTPS.",
+ "knows": [],
+ "routing": {
+  "evidence": "nessun comando da scrivere; il libro fa cifrare a mano, calcolare RSA e Diffie-Hellman con numeri piccoli, e seguire TLS un passo alla volta. 25 lezioni di meccanismi, 7 di idee",
+  "approved": "29 dicembre 2026",
+  "lessons": {
+   "inizio": [
+    "idea",
+    "quale proprietà manca, quando qualcosa va storto"
+   ],
+   "8.2": [
+    "idea",
+    "il segreto è la chiave, non il metodo"
+   ],
+   "8.2.1": [
+    "mechanism",
+    "spostare lettere, e provare tutti gli spostamenti"
+   ],
+   "8.2.1b": [
+    "mechanism",
+    "le frequenze attraversano la cifratura"
+   ],
+   "8.2.1c": [
+    "idea",
+    "che cosa ha in mano chi attacca"
+   ],
+   "8.2.1d": [
+    "mechanism",
+    "più dischi a turno, e lo schema che si ripete"
+   ],
+   "8.2.1e": [
+    "mechanism",
+    "blocchi, tabelle, corrispondenza uno a uno"
+   ],
+   "8.2.1f": [
+    "mechanism",
+    "quanto si allarga un bit a ogni giro"
+   ],
+   "8.2.1g": [
+    "mechanism",
+    "ogni bit di chiave raddoppia il lavoro"
+   ],
+   "8.2.1h": [
+    "mechanism",
+    "blocchi uguali, risultati uguali"
+   ],
+   "8.2.1i": [
+    "mechanism",
+    "la catena, e a che cosa serve l'IV"
+   ],
+   "8.2.2": [
+    "mechanism",
+    "quale delle due chiavi, per fare che cosa"
+   ],
+   "8.2.2b": [
+    "mechanism",
+    "costruire una coppia di chiavi e usarla"
+   ],
+   "8.2.2c": [
+    "mechanism",
+    "la chiave pubblica consegna quella di sessione"
+   ],
+   "8.2.2d": [
+    "mechanism",
+    "da che cosa si ricava la chiave privata"
+   ],
+   "8.2.2e": [
+    "mechanism",
+    "due numeri pubblici, un segreto"
+   ],
+   "8.3": [
+    "idea",
+    "segreto non vuol dire intatto"
+   ],
+   "8.3.1": [
+    "mechanism",
+    "che cosa succede se due messaggi hanno la stessa impronta"
+   ],
+   "8.3.2": [
+    "mechanism",
+    "un'impronta con dentro un segreto"
+   ],
+   "8.3.3": [
+    "mechanism",
+    "firmare con la privata, controllare con la pubblica"
+   ],
+   "8.3.3b": [
+    "idea",
+    "una firma non dice di chi è la chiave"
+   ],
+   "8.3.3c": [
+    "mechanism",
+    "leggere un certificato e la sua catena"
+   ],
+   "8.4": [
+    "idea",
+    "autentico non vuol dire di adesso"
+   ],
+   "8.6": [
+    "idea",
+    "tre proprietà sopra TCP"
+   ],
+   "8.6.1": [
+    "mechanism",
+    "la stretta di mano, e la prova che è Alice"
+   ],
+   "8.6.1b": [
+    "mechanism",
+    "quattro chiavi da un segreto"
+   ],
+   "8.6.1c": [
+    "mechanism",
+    "record, HMAC e numero di sequenza"
+   ],
+   "8.6.1d": [
+    "mechanism",
+    "che cosa si legge dal cavo"
+   ],
+   "8.6.2": [
+    "mechanism",
+    "il controllo finale della stretta di mano"
+   ],
+   "8.6.2b": [
+    "mechanism",
+    "la sessione ripetuta, e i nonce"
+   ],
+   "8.6.2c": [
+    "mechanism",
+    "il record di chiusura"
+   ],
+   "8.6.2d": [
+    "mechanism",
+    "la stretta di mano di TLS 1.3"
+   ]
+  }
+ },
+ "not_trained": {}
+}
