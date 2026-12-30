@@ -1,0 +1,76 @@
+{
+ "theory": "../ch1",
+ "aim": "Davanti a un'attesa, dire di che cosa è fatta: sommare i ritardi di una strada, prevedere una fila prima di vederla, leggere un traceroute senza accusare il router sbagliato, scegliere dove spendere.",
+ "knows": [],
+ "routing": {
+  "evidence": "nessun comando da scrivere, tranne traceroute che si legge; i problemi degli autori chiedono conti su ritardi, code e throughput. 14 lezioni di meccanismi, 2 di idee",
+  "approved": "29 dicembre 2026",
+  "lessons": {
+   "inizio": [
+    "mechanism",
+    "pacchetti, L/R e store-and-forward: tornano in ogni conto"
+   ],
+   "1.4": [
+    "idea",
+    "tre limiti diversi, da non confondere"
+   ],
+   "1.4.1": [
+    "mechanism",
+    "quattro attese in fila in ogni nodo"
+   ],
+   "1.4.1b": [
+    "mechanism",
+    "L/R e d/s, due conti separati"
+   ],
+   "1.4.1c": [
+    "idea",
+    "che cosa cambia una porta più veloce, e che cosa no"
+   ],
+   "1.4.1d": [
+    "mechanism",
+    "quale addendo comanda, su collegamenti veri"
+   ],
+   "1.4.2": [
+    "mechanism",
+    "quanto entra, quanto esce, e la fila che ne viene"
+   ],
+   "1.4.2b": [
+    "mechanism",
+    "stessa media, arrivi diversi"
+   ],
+   "1.4.2c": [
+    "mechanism",
+    "la curva dell'attesa vicino al pieno"
+   ],
+   "1.4.2d": [
+    "mechanism",
+    "la coda ha un numero di posti"
+   ],
+   "1.4.3": [
+    "mechanism",
+    "la somma di tutte le tappe"
+   ],
+   "1.4.3b": [
+    "mechanism",
+    "come lavora traceroute, e come si legge"
+   ],
+   "1.4.3c": [
+    "mechanism",
+    "l'attesa prima di partire"
+   ],
+   "1.4.4": [
+    "mechanism",
+    "istantaneo e medio"
+   ],
+   "1.4.4b": [
+    "mechanism",
+    "passa il minimo"
+   ],
+   "1.4.4c": [
+    "mechanism",
+    "il cavo in comune, diviso fra tutti"
+   ]
+  }
+ },
+ "not_trained": {}
+}

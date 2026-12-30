@@ -42,7 +42,7 @@ h1{font-size:clamp(30px,4.4vw,42px);line-height:1.08;letter-spacing:-.015em;colo
 .ch>b{color:var(--blue);font-weight:600}.ch strong{display:block;line-height:1.3;color:var(--head);font-weight:600}.ch small{font-size:14px;color:var(--dim)}
 .ch.off strong{color:var(--dim);font-weight:500}.ch.off>b{color:var(--dim)}
 .act{display:flex;flex-wrap:wrap;gap:6px;justify-content:end}
-.ch .tick{width:44px;padding:0;font-size:18px}
+.ch .act{display:grid;grid-template-columns:98px 122px}.ch .act .btn{justify-content:center}.ch .tick{min-width:118px;font-size:14px;font-weight:400;color:var(--dim)}.ch .tick[aria-pressed=true]{color:var(--green,#34d399)}.ch .tally{display:block;color:#34d399}
 .msg{margin-top:14px;font-size:14px;color:#f0b76a}
 .how{margin-top:52px;padding-top:28px;border-top:1px solid var(--line)}.how h2{font-size:24px;color:var(--head);margin-bottom:14px}
 .how ol{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:18px;padding:0;list-style:none}.how li{font-size:15px;border-top:3px solid var(--blue);padding-top:10px}.how b{display:block;color:var(--head);font-size:17px}
@@ -71,8 +71,8 @@ const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(
 let cat, topic, open = null, shown = null, db = null, canSave = false, state = { done: {}, last: null };
 // On the web (scripts/pubblica.mjs adds data-web) the chapters are pages of this same site and the progress lives in the browser; as a Claude artifact they are embeds and a database
 const web = "web" in document.documentElement.dataset;
-if (web) state = { done: Object.fromEntries([1, 2, 3, 4, 6, 8].map((n) => ["reti-" + n, "2026-12-28"])), last: "reti-1" }; // where the artifact stood on the day of the move
 try { state = { ...state, ...JSON.parse(localStorage.getItem(KEY)) }; } catch {}
+if (web) for (const id in state.done) if (state.done[id] === "2026-12-28") delete state.done[id]; // the networking chapters came already marked: only the reader marks a chapter
 const cache = () => { try { localStorage.setItem(KEY, JSON.stringify(state)); } catch {} };
 const say = (t) => { $("msg").hidden = !t; $("msg").textContent = t || ""; };
 const chapters = (t) => (cat.topics[t].books || []).flatMap((b) => b.chapters || []);
@@ -109,6 +109,8 @@ async function connect() {
 }
 
 // ---- home
+// The theory pages keep the lessons marked as finished in this same browser: reti-2 is kurose-2, sql-3 is beaulieu-3
+const lessons = (id) => { if (!web) return ""; try { const { finished = [], total } = JSON.parse(localStorage.getItem("textbook:" + id.replace("reti", "kurose").replace("sql", "beaulieu"))) || {}; return total && finished.length ? `<small class="tally">${finished.length} di ${total} lezioni finite</small>` : ""; } catch { return ""; } };
 // Only touch the page when something changed: a redraw between press and release would lose the click
 const put = (i, html) => { if ($(i).dataset.html !== html) { $(i).innerHTML = html; $(i).dataset.html = html; } };
 function draw() {
@@ -118,12 +120,12 @@ function draw() {
   const focus = document.activeElement?.id;
   put("house", `<svg viewBox="0 0 600 92" aria-hidden="true"><circle cx="520" cy="26" r="12" fill="#dfe9f5"/><g fill="#9fb6d1"><circle cx="60" cy="24" r="1.6"/><circle cx="130" cy="52" r="1.2"/><circle cx="205" cy="16" r="1.4"/><circle cx="420" cy="18" r="1.3"/><circle cx="568" cy="62" r="1.5"/></g><path d="M432 60V30h26v44z" fill="#4a3630"/><path d="M432 30h26v5h-26z" fill="#6b4d43"/><path d="M22 92 300 14 578 92z" fill="#7a3f35"/><path d="M300 14 578 92H300z" fill="#653229"/><circle cx="300" cy="62" r="13" fill="#26364a"/><path d="M300 49v26M287 62h26" stroke="#7a3f35" stroke-width="3"/></svg>` + cat.layers.map((l, i) => `<div class="floor ${i === cat.layers.length - 1 ? "under" : ""}"><h2>${esc(l.name)}</h2><div class="rooms">${l.topics.map(room).join("")}</div></div>`).join(""));
   const t = cat.topics[topic];
-  const tick = (id, what) => `<button class="btn tick" id="tick-${id}" data-tick="${id}" aria-pressed="${!!state.done[id]}" aria-label="${what}" title="${what}" ${canSave ? "" : "disabled"}>${state.done[id] ? "✓" : "○"}</button>`;
-  const row = (c) => `<li class="ch ${c.theory ? "" : "off"}"><b>${esc(c.n)}</b><span><strong>${esc(c.title)}</strong><small>${esc(c.covers)}</small></span><span class="act">${c.theory ? `<a class="btn" href="#${c.id}">Teoria</a>${tick(c.id, "Teoria studiata")}` : `<small>Da preparare</small>`}${c.workbook ? `${web ? `<a class="btn" href="#${c.id}-esercizi">Esercizi</a>` : `<a class="btn" href="${esc(c.workbook)}" target="_blank" rel="noopener">Esercizi ↗</a>`}${tick(c.id + "-esercizi", "Esercizi fatti")}` : ""}</span></li>`;
+  const tick = (id, no, yes, title) => `<button class="btn tick" id="tick-${id}" data-tick="${id}" aria-pressed="${!!state.done[id]}" aria-label="${esc(title)}: ${state.done[id] ? yes : no}" ${canSave ? "" : "disabled"}>${state.done[id] ? "✓ " + yes : no}</button>`;
+  const row = (c) => `<li class="ch ${c.theory ? "" : "off"}"><b>${esc(c.n)}</b><span><strong>${esc(c.title)}</strong><small>${esc(c.covers)}</small>${lessons(c.id)}</span><span class="act">${c.theory ? `<a class="btn" href="#${c.id}">Teoria</a>${tick(c.id, "Segna finita", "Finita", "Teoria, " + c.title)}` : `<small>Da preparare</small>`}${c.workbook ? `${web ? `<a class="btn" href="#${c.id}-esercizi">Esercizi</a>` : `<a class="btn" href="${esc(c.workbook)}" target="_blank" rel="noopener">Esercizi ↗</a>`}${tick(c.id + "-esercizi", "Segna fatti", "Fatti", "Esercizi, " + c.title)}` : ""}</span></li>`;
   put("topic", `<h2>${esc(t.name)}</h2><p class="lvl">${[t.level && "Livello: " + t.level.toLowerCase(), t.first && "fra le prime da fare"].filter(Boolean).map(esc).join(" · ")}</p><p>${esc(t.about)}</p>` + (t.books || []).map((b) => `<div class="book"><h3>${esc(b.title)}</h3>${b.note || b.todo ? `<p>${esc([b.note, b.todo && b.todo + "."].filter(Boolean).join(" "))}</p>` : ""}${b.chapters ? `<ul>${b.chapters.map(row).join("")}</ul>` : ""}</div>`).join("") + (t.books ? "" : `<div class="book"><p>Per questa materia non c'è ancora niente da aprire.</p></div>`) + (cat.next.topic === topic ? `<p class="lvl" style="margin-top:16px">${esc(cat.next.text)}</p>` : ""));
   const last = state.last && find(state.last);
   $("resume").hidden = !last; if (last) $("resume").textContent = `Riprendi: ${last.title}`;
-  if (open) { const on = !!state.done[open.id]; $("done").textContent = on ? "✓ Studiato" : "Segna come studiato"; $("done").setAttribute("aria-pressed", on); $("done").disabled = !canSave; }
+  if (open) { const on = !!state.done[open.id]; $("done").textContent = on ? "✓ Capitolo finito" : "Segna il capitolo come finito"; $("done").setAttribute("aria-pressed", on); $("done").disabled = !canSave; }
   if (focus && document.activeElement?.id !== focus) $(focus)?.focus({ preventScroll: true });
 }
 
@@ -165,6 +167,7 @@ document.addEventListener("click", (e) => {
 $("resume").onclick = () => { location.hash = state.last; };
 $("done").onclick = () => open && toggle(open.id);
 addEventListener("hashchange", route);
+addEventListener("storage", (e) => { if (e.key?.startsWith("textbook:")) draw(); });
 try { const r = await fetch("catalog.json"); if (!r.ok) throw Error(r.status); cat = await r.json(); topic = cat.next.topic; route(); connect(); }
 catch (e) { console.error(e); $("house").innerHTML = `<p class="wait">Il percorso non si è caricato. Ricarica la pagina.</p>`; }
 </script></body></html>
