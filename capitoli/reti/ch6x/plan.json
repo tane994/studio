@@ -1,0 +1,84 @@
+{
+ "theory": "../ch6",
+ "aim": "Dire a che passo si è fermata una richiesta, chi legge quale indirizzo, dove si intasa una rete di data center e quale rimedio serve, e rispondere bene alla domanda «che cosa succede quando premi Invio».",
+ "knows": [],
+ "routing": {
+  "evidence": "nessun comando da scrivere; il libro fa seguire ventiquattro passi e fare il conto dei flussi. 13 lezioni di meccanismi, 5 di idee",
+  "approved": "29 dicembre 2026",
+  "lessons": {
+   "inizio": [
+    "mechanism",
+    "trama, busta, e quale indirizzo cambia a ogni tratto"
+   ],
+   "inizio-b": [
+    "mechanism",
+    "lo switch che impara, ARP, le VLAN"
+   ],
+   "6.6.1": [
+    "idea",
+    "rack, TOR, e che cosa si rompe insieme"
+   ],
+   "6.6.1b": [
+    "mechanism",
+    "che cosa legge e che cosa riscrive un load balancer"
+   ],
+   "6.6.1c": [
+    "mechanism",
+    "salire fino al primo switch in comune, VLAN, doppioni"
+   ],
+   "6.6.1d": [
+    "mechanism",
+    "dividere un cavo fra i flussi"
+   ],
+   "6.6.1e": [
+    "mechanism",
+    "un flusso, una strada"
+   ],
+   "6.6.2": [
+    "idea",
+    "piano dei dati e piano di controllo"
+   ],
+   "6.6.2b": [
+    "mechanism",
+    "spostare una macchina accesa"
+   ],
+   "6.6.2c": [
+    "mechanism",
+    "una coda piccola e un timer lungo"
+   ],
+   "6.6.2d": [
+    "idea",
+    "avvisare prima, togliere un passaggio, far passare avanti"
+   ],
+   "6.6.2e": [
+    "idea",
+    "vicino abbastanza, lontano abbastanza"
+   ],
+   "6.7": [
+    "idea",
+    "chi c'è nella storia"
+   ],
+   "6.7.1": [
+    "mechanism",
+    "passi 1-7"
+   ],
+   "6.7.2": [
+    "mechanism",
+    "passi 8-13"
+   ],
+   "6.7.3": [
+    "mechanism",
+    "passi 14-17"
+   ],
+   "6.7.4": [
+    "mechanism",
+    "passi 18-24"
+   ],
+   "6.7.4b": [
+    "mechanism",
+    "contare i viaggi"
+   ]
+  }
+ },
+ "not_trained": {}
+}

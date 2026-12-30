@@ -14,7 +14,7 @@
       {"id": "reti-2", "n": "2", "title": "Il livello applicativo", "covers": "HTTP, cache, DNS, CDN", "theory": "https://claude.ai/artifact/Q45pr5xF7bYTveo47J61YB", "workbook": "https://claude.ai/artifact/V47pfAKFF4kzYu7Bnpgztn"},
       {"id": "reti-3", "n": "3", "title": "Il livello di trasporto", "covers": "UDP, TCP, QUIC", "theory": "https://claude.ai/artifact/RoxMy7N95vJvWJXAYA4iSH", "workbook": "https://claude.ai/artifact/CKbdrchcFpM7pcwmTNDUj9"},
       {"id": "reti-4", "n": "4", "title": "IP e gli indirizzi", "covers": "Subnet, NAT, IPv6", "theory": "https://claude.ai/artifact/8782f6rVu1igAeG1fqMwvH", "workbook": "https://claude.ai/artifact/XzJihCM6noWaVRL4HrY2jk"},
-      {"id": "reti-6", "n": "6", "title": "Data center e il viaggio di una richiesta", "covers": "Load balancing, da Invio alla pagina", "theory": "https://claude.ai/artifact/SDLwVF9zKdGKqNK5QJ9Jc1"},
+      {"id": "reti-6", "n": "6", "title": "Data center e il viaggio di una richiesta", "covers": "Load balancing, da Invio alla pagina", "theory": "https://claude.ai/artifact/SDLwVF9zKdGKqNK5QJ9Jc1", "workbook": "https://claude.ai/artifact/LuioGPW5mnzo1T7svsS2Fr"},
       {"id": "reti-8", "n": "8", "title": "Parlare in segreto davanti a tutti", "covers": "Crittografia, firme, TLS", "theory": "https://claude.ai/artifact/Kd2oWrCjrajKMdmuG7UhME"}
     ]}]},
   "database": {"n": 2, "name": "Database", "level": "A fondo", "first": true, "about": "Scrivere le query da zero e saper spiegare schema, indici, query plan, transazioni, paginazione e N+1. Non amministrare un server.", "books": [
