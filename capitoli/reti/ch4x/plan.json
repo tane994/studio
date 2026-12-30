@@ -1,0 +1,66 @@
+{
+ "theory": "../ch4",
+ "aim": "Leggere un indirizzo e dire dove porta, seguire un datagramma attraverso NAT, tunnel e strade strette, tagliare un blocco senza sprechi, e capire dalle tabelle perché un pacchetto non arriva.",
+ "knows": [
+  "JavaScript"
+ ],
+ "routing": {
+  "evidence": "nessun comando da scrivere; i problemi degli autori chiedono di seguire tabelle, prefissi e NAT con i numeri. 9 lezioni di meccanismi, 3 di idee, 1 di progetto",
+  "approved": "29 dicembre 2026",
+  "lessons": {
+   "inizio": [
+    "idea",
+    "inoltro, instradamento, e quello che resta agli host"
+   ],
+   "4.3.1": [
+    "mechanism",
+    "leggere un header, campo per campo"
+   ],
+   "4.3.1b": [
+    "mechanism",
+    "TTL, protocollo e checksum a ogni tappa"
+   ],
+   "4.3.2": [
+    "mechanism",
+    "contare interfacce e subnet"
+   ],
+   "4.3.2b": [
+    "mechanism",
+    "dire se un indirizzo sta in un blocco"
+   ],
+   "4.3.2c": [
+    "mechanism",
+    "scegliere la riga con il prefisso più lungo"
+   ],
+   "4.3.2d": [
+    "model",
+    "tagliare un blocco fra clienti diversi"
+   ],
+   "4.3.2e": [
+    "mechanism",
+    "quattro messaggi, e un prestito che scade"
+   ],
+   "4.3.3": [
+    "mechanism",
+    "la tabella di traduzione, da dentro e da fuori"
+   ],
+   "4.3.3b": [
+    "idea",
+    "chi legge la busta e chi guarda dentro"
+   ],
+   "4.3.4": [
+    "idea",
+    "perché serviva, e perché il NAT ha tolto fretta"
+   ],
+   "4.3.4b": [
+    "mechanism",
+    "che cosa fa un router IPv6 con un datagramma troppo grande"
+   ],
+   "4.3.4c": [
+    "mechanism",
+    "una busta dentro l'altra, e i due protocolli insieme"
+   ]
+  }
+ },
+ "not_trained": {}
+}
