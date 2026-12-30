@@ -10,7 +10,7 @@
  "topics": {
   "networking": {"n": 1, "name": "Networking", "about": "Cosa succede fra un clic e la risposta: latenza, HTTP, DNS, CDN, TCP, IP, data center, TLS.", "books": [
     {"title": "Computer Networking, Kurose e Ross", "note": "Le sezioni scelte per il system design. L'ordine di lettura consigliato parte dal capitolo 2.", "chapters": [
-      {"id": "reti-2", "n": "2", "title": "Il livello applicativo", "covers": "HTTP, cache, DNS, CDN", "theory": "https://claude.ai/artifact/Q45pr5xF7bYTveo47J61YB"},
+      {"id": "reti-2", "n": "2", "title": "Il livello applicativo", "covers": "HTTP, cache, DNS, CDN", "theory": "https://claude.ai/artifact/Q45pr5xF7bYTveo47J61YB", "workbook": "https://claude.ai/artifact/V47pfAKFF4kzYu7Bnpgztn"},
       {"id": "reti-1", "n": "1", "title": "Dove se ne va il tempo", "covers": "Ritardi, code, throughput", "theory": "https://claude.ai/artifact/RcwX1Ni1zPZYheVadkTtG8"},
       {"id": "reti-3", "n": "3", "title": "Il livello di trasporto", "covers": "UDP, TCP, QUIC", "theory": "https://claude.ai/artifact/RoxMy7N95vJvWJXAYA4iSH"},
       {"id": "reti-4", "n": "4", "title": "IP e gli indirizzi", "covers": "Subnet, NAT, IPv6", "theory": "https://claude.ai/artifact/8782f6rVu1igAeG1fqMwvH"},

@@ -1,0 +1,112 @@
+{
+ "theory": "../ch2",
+ "aim": "Seguire una richiesta dal nome alla risposta, capire dal sintomo fin dove è arrivata, sentire quando una spiegazione non regge, prevedere attese e scadenze prima di vederle, difendere una scelta di progetto.",
+ "knows": [
+  "JavaScript"
+ ],
+ "routing": {
+  "evidence": "nessun comando da eseguire nel testo scelto; i problemi degli autori in fondo al capitolo chiedono conti sugli RTT, sulle cache e passi da seguire. 13 lezioni di meccanismi, 11 di idee",
+  "approved": "29 dicembre 2026",
+  "lessons": {
+   "inizio": [
+    "idea",
+    "di che cosa parla il capitolo, e le parole date per scontate"
+   ],
+   "2.1": [
+    "idea",
+    "le applicazioni vivono negli host, i router inoltrano"
+   ],
+   "2.1.1": [
+    "idea",
+    "client-server e peer-to-peer, e che cosa si paga"
+   ],
+   "2.1.2": [
+    "mechanism",
+    "come un messaggio trova il processo giusto: indirizzo e porta"
+   ],
+   "2.1.3": [
+    "idea",
+    "che cosa si può chiedere a un trasporto"
+   ],
+   "2.1.4": [
+    "idea",
+    "che cosa promettono TCP, UDP e TLS, e che cosa nessuno"
+   ],
+   "2.1.5": [
+    "idea",
+    "un protocollo come accordo pubblico"
+   ],
+   "2.2.1": [
+    "mechanism",
+    "una richiesta per oggetto, e un server senza memoria"
+   ],
+   "2.2.2": [
+    "mechanism",
+    "quanti RTT costa ogni file"
+   ],
+   "2.2.3": [
+    "mechanism",
+    "che cosa dice ogni riga di una richiesta e di una risposta"
+   ],
+   "2.2.4": [
+    "mechanism",
+    "il numero nel browser, i dati nel database"
+   ],
+   "2.2.5": [
+    "mechanism",
+    "la copia vicina, l'hit rate e l'intensità di traffico"
+   ],
+   "2.2.5b": [
+    "mechanism",
+    "chiedere se la copia è ancora buona"
+   ],
+   "2.2.6": [
+    "mechanism",
+    "i frame alternati su una connessione sola"
+   ],
+   "2.4.1": [
+    "idea",
+    "perché servono i nomi, e che cos'altro fa il DNS"
+   ],
+   "2.4.2": [
+    "idea",
+    "perché un database unico non reggerebbe"
+   ],
+   "2.4.2b": [
+    "mechanism",
+    "il giro di una domanda, e le copie"
+   ],
+   "2.4.3": [
+    "mechanism",
+    "quattro campi e quattro tipi, e da un record si passa a un altro"
+   ],
+   "2.4.3b": [
+    "mechanism",
+    "chi scrive che cosa, e come si difende"
+   ],
+   "2.6.1": [
+    "idea",
+    "che cos'è un video per la rete"
+   ],
+   "2.6.2": [
+    "mechanism",
+    "la scorta, e la qualità scelta pezzo per pezzo"
+   ],
+   "2.6.3": [
+    "idea",
+    "tre problemi di un data center solo"
+   ],
+   "2.6.3b": [
+    "mechanism",
+    "il DNS usato per scegliere la sede"
+   ],
+   "2.6.4": [
+    "idea",
+    "push e pull, due progetti a confronto"
+   ]
+  }
+ },
+ "not_trained": {
+  "inizio": "dà le parole che servono a leggere il resto: tornano in tutti gli esercizi"
+ }
+}
